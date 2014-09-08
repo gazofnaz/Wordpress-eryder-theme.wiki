@@ -9,7 +9,7 @@ For now, it's a place to store admin/db operation steps, to allow for easy repli
 1. Go to **Plugins -> Installed Plugins -> Types -> Activate**
 1. Create custom field
     1. Go to **Types**
-    1. Group Name: **Image*
+    1. Group Name: **Image**
     1. **New Custom Field**
     1. Type **Image**
     1. Name: **Post Image**
