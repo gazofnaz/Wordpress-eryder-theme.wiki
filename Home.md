@@ -4,6 +4,7 @@ For now, it's a place to store admin/db operation steps, to allow for easy repli
 ## Static File Changes
 1. Update **wp-config.php** with the correct DB credentials
 1. Download **http://wordpress.org/plugins/types/**. Extract & Copy to **/wp-content/plugins/**
+1. Download **https://github.com/twittem/wp-bootstrap-navwalker/blob/master/wp_bootstrap_navwalker.php**. Copy to theme directory
 
 ## wp-admin Setting Changes
 1. Go to **Appearance -> Themes -> eryder -> Activate**
