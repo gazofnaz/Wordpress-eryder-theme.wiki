@@ -14,3 +14,4 @@ For now, it's a place to store admin/db operation steps, to allow for easy repli
     1. Type **Image**
     1. Name: **Post Image**
     1. Slug: **post-image**
+    1. Check "Allow multiple instances of this field"
