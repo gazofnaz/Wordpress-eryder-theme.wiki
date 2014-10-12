@@ -1,12 +1,16 @@
 # Welcome to the Wordpress-eryder-theme wiki!
 
 For now, it's a place to store admin/db operation steps, to allow for easy replication across environments.
-
+## Static File Changes
 1. Update **wp-config.php** with the correct DB credentials
+1. Download **http://wordpress.org/plugins/types/**. Extract & Copy to **/wp-content/plugins/**
+
+## wp-admin Setting Changes
 1. Go to **Appearance -> Themes -> eryder -> Activate**
 1. Go to **Appearance -> Menus-> New Menu "Main" -> Add Some Pages -> Save**
-1. Download **http://wordpress.org/plugins/types/**. Extract & Copy to **/wp-content/plugins/**
 1. Go to **Plugins -> Installed Plugins -> Types -> Activate**
+
+## Custom Field Settings
 1. Create custom field
     1. Go to **Types**
     1. Group Name: **Image**
@@ -15,6 +19,8 @@ For now, it's a place to store admin/db operation steps, to allow for easy repli
     1. Name: **Post Image**
     1. Slug: **post-image**
     1. Check "Allow multiple instances of this field"
+
+## Create Categories
 1. Create Categories
     1. Go to **Posts -> Categories**
     1. Add New Category
