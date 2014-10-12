@@ -1,4 +1,4 @@
-# Welcome to the Wordpress-eryder-theme wiki!
+# Setup guide for eryder Site
 
 For now, it's a place to store admin/db operation steps, to allow for easy replication across environments.
 ## Static File Changes
