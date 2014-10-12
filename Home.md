@@ -15,3 +15,11 @@ For now, it's a place to store admin/db operation steps, to allow for easy repli
     1. Name: **Post Image**
     1. Slug: **post-image**
     1. Check "Allow multiple instances of this field"
+1. Create Categories
+    1. Go to **Posts -> Categories**
+    1. Add New Category
+        1. `Work, work, All work`
+        1. `Artwork, artwork, Parent: Work, Art work`
+        1. `Production Design, production, Parent: Work, Film, TV & Theatre Work`
+        1. `Fine Art, fineart, Parent: Work, Fine Art Work`
+        1. `Design, design, Parent: Work, Design & Illustration`
