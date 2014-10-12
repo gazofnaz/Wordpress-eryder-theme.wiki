@@ -10,6 +10,12 @@ For now, it's a place to store admin/db operation steps, to allow for easy repli
 1. Go to **Appearance -> Menus-> New Menu "Main" -> Add Some Pages -> Save**
 1. Go to **Plugins -> Installed Plugins -> Types -> Activate**
 
+## Create Posts/Pages
+1. Go to **Pages -> Add New**
+1. Title: `Home`
+1. Body text: `<h2 style="text-align: center;"><a href="mailto:info@elspethryder.com">info@elspethryder.com</a></h2>`
+1. Any image
+
 ## Custom Field Settings
 1. Create custom field
     1. Go to **Types**
