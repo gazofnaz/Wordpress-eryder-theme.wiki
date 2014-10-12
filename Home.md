@@ -8,7 +8,8 @@ For now, it's a place to store admin/db operation steps, to allow for easy repli
 
 ## wp-admin Setting Changes
 1. Go to **Appearance -> Themes -> eryder -> Activate**
-1. Go to **Appearance -> Menus-> New Menu "Main" -> Add Some Pages -> Save**
+1. Go to **Appearance -> Menus-> New Menu "Primary" -> Add Some Pages -> Save**
+1. Go to **Manage Locations -> Primary -> Primary**
 1. Go to **Plugins -> Installed Plugins -> Types -> Activate**
 
 ## Create Posts/Pages
