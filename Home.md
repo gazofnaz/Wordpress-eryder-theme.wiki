@@ -38,3 +38,8 @@ For now, it's a place to store admin/db operation steps, to allow for easy repli
         1. `Production Design, production, Parent: Work, Film, TV & Theatre Work`
         1. `Fine Art, fineart, Parent: Work, Fine Art Work`
         1. `Design, design, Parent: Work, Design & Illustration`
+
+## Permalinks
+1. Go to Settings -> Permalinks
+1. Select "Post Name"
+1. Save Changes
