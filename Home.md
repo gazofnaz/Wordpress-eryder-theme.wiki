@@ -1,6 +1,12 @@
 # Setup guide for eryder Site
 
 For now, it's a place to store admin/db operation steps, to allow for easy replication across environments.
+
+## Install WP
+1. Follow this guide: http://code.tutsplus.com/articles/download-and-install-wordpress-via-the-shell-over-ssh--wp-24403
+1. Clone this repo into wp-content/themes/eryder
+1. create database called eryder
+
 ## Static File Changes
 1. Update **wp-config.php** with the correct DB credentials
 1. Download **http://wordpress.org/plugins/types/**. Extract & Copy to **/wp-content/plugins/**
