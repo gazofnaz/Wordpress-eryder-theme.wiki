@@ -4,7 +4,8 @@ For now, it's a place to store admin/db operation steps, to allow for easy repli
 
 ## Install WP
 1. Follow this guide: http://code.tutsplus.com/articles/download-and-install-wordpress-via-the-shell-over-ssh~~wp-24403
-1. Clone this repo into wp-content/themes/eryder
+1. `cd <site>/wp-content/`
+1. `git clone git@github.com:gazofnaz/Wordpress-eryder-theme.git themes/eryder`
 1. create database called eryder
 
 ## Static File Changes
